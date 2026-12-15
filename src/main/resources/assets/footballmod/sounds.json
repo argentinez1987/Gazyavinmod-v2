@@ -1,0 +1,8 @@
+{
+  "footballer_death": {
+    "subtitle": "subtitles.footballmod.footballer.death",
+    "sounds": [
+      { "name": "footballmod:entity/footballer_death", "stream": true }
+    ]
+  }
+}
